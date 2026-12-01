@@ -15,6 +15,22 @@
             "nextflow": "25.10.4"
         }
     },
+    "basic_versions_cuda": {
+        "content": [
+            [
+                [
+                    "DENOISE",
+                    "cuda",
+                    "no CUDA available"
+                ]
+            ]
+        ],
+        "timestamp": "2026-12-02T17:15:12.389469",
+        "meta": {
+            "nf-test": "0.9.4",
+            "nextflow": "25.10.4"
+        }
+    },
     "matching_versions_pydiffuse": {
         "content": [
             [
@@ -47,6 +63,22 @@
             "nextflow": "25.10.4"
         }
     },
+    "ext_versions_cuda": {
+        "content": [
+            [
+                [
+                    "DENOISE",
+                    "cuda",
+                    "no CUDA available"
+                ]
+            ]
+        ],
+        "timestamp": "2026-12-02T17:15:37.948289",
+        "meta": {
+            "nf-test": "0.9.4",
+            "nextflow": "25.10.4"
+        }
+    },
     "matching_versions_python": {
         "content": [
             [
@@ -74,6 +106,22 @@
             ]
         ],
         "timestamp": "2026-09-18T17:19:52.587218",
+        "meta": {
+            "nf-test": "0.9.4",
+            "nextflow": "25.10.4"
+        }
+    },
+    "matching_versions_cuda": {
+        "content": [
+            [
+                [
+                    "DENOISE",
+                    "cuda",
+                    "no CUDA available"
+                ]
+            ]
+        ],
+        "timestamp": "2026-12-02T17:15:24.767224",
         "meta": {
             "nf-test": "0.9.4",
             "nextflow": "25.10.4"

@@ -48,6 +48,7 @@ nextflow_process {
                 { assert Math.abs(firstValue(process.out.denoised[0][1]) - 0.181) < 0.01 },
                 { assert snapshot(process.out.versions_python).match("basic_versions_python") },
                 { assert snapshot(process.out.versions_pydiffuse).match("basic_versions_pydiffuse") },
+                { assert snapshot(process.out.versions_cuda).match("basic_versions_cuda") },
             )
         }
     }
@@ -79,6 +80,7 @@ nextflow_process {
                 { assert file(process.out.denoised[0][1]).name == "test_denoised.pt" },
                 { assert snapshot(process.out.versions_python).match("matching_versions_python") },
                 { assert snapshot(process.out.versions_pydiffuse).match("matching_versions_pydiffuse") },
+                { assert snapshot(process.out.versions_cuda).match("matching_versions_cuda") },
             )
         }
     }
@@ -110,6 +112,7 @@ nextflow_process {
                 { assert Math.abs(firstValue(process.out.denoised[0][1]) - 1.039) < 0.01 },
                 { assert snapshot(process.out.versions_python).match("ext_versions_python") },
                 { assert snapshot(process.out.versions_pydiffuse).match("ext_versions_pydiffuse") },
+                { assert snapshot(process.out.versions_cuda).match("ext_versions_cuda") },
             )
         }
     }
