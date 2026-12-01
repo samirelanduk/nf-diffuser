@@ -15,6 +15,22 @@
             "nextflow": "25.10.4"
         }
     },
+    "basic_versions_cuda": {
+        "content": [
+            [
+                [
+                    "VAE_DECODE",
+                    "cuda",
+                    "no CUDA available"
+                ]
+            ]
+        ],
+        "timestamp": "2026-12-02T17:15:49.33908",
+        "meta": {
+            "nf-test": "0.9.4",
+            "nextflow": "25.10.4"
+        }
+    },
     "basic_versions_pydiffuse": {
         "content": [
             [

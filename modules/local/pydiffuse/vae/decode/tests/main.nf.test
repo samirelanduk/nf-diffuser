@@ -29,6 +29,7 @@ nextflow_process {
                 { assert javax.imageio.ImageIO.read(file(process.out.image[0][1])).height == 72 },
                 { assert snapshot(process.out.versions_python).match("basic_versions_python") },
                 { assert snapshot(process.out.versions_pydiffuse).match("basic_versions_pydiffuse") },
+                { assert snapshot(process.out.versions_cuda).match("basic_versions_cuda") },
             )
         }
     }
