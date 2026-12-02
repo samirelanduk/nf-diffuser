@@ -3,7 +3,7 @@ process IMAGEQC_CLIPSCORE {
     label "process_low"
 
     conda "${moduleDir}/environment.yml"
-    container "docker.io/samirelanduk/pydiffuse:0.4.1"
+    container "docker.io/samirelanduk/pydiffuse:0.5.0"
 
     input:
     tuple val(meta), path(image)
