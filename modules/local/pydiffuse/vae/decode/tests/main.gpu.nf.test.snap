@@ -5,7 +5,7 @@
                 [
                     "VAE_DECODE",
                     "python",
-                    "3.13.11"
+                    "3.13.18"
                 ]
             ]
         ],
@@ -21,7 +21,7 @@
                 [
                     "VAE_DECODE",
                     "cuda",
-                    "no CUDA available"
+                    "13.0"
                 ]
             ]
         ],

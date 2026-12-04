@@ -5,7 +5,7 @@
                 [
                     "DENOISE",
                     "python",
-                    "3.13.11"
+                    "3.13.18"
                 ]
             ]
         ],
@@ -21,7 +21,7 @@
                 [
                     "DENOISE",
                     "cuda",
-                    "no CUDA available"
+                    "13.0"
                 ]
             ]
         ],
