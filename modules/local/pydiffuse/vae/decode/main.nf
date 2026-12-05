@@ -3,7 +3,9 @@ process VAE_DECODE {
     label "process_single"
     label "process_gpu"
 
-    conda "${moduleDir}/environment.yml"
+    conda "${ task.accelerator ?
+        "${moduleDir}/environment.gpu.yml" :
+        "${moduleDir}/environment.yml" }"
     container "${ task.accelerator ?
         'docker.io/samirelanduk/pydiffuse:0.5.0-cuda' :
         'docker.io/samirelanduk/pydiffuse:0.5.0' }"
