@@ -7,9 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### `Added`
 
+- GPU support for denoising and VAE decoding with `-profile gpu`: CUDA on NVIDIA GPUs (with Docker, Singularity, Apptainer or Conda), or MPS on Apple Silicon without containers
+
 ### `Fixed`
 
 ### `Dependencies`
+
+- pydiffuse 0.4.1 → 0.5.0 in all modules, with CUDA images for GPU runs
+- Python 3.13.15 → 3.13.18 in Conda environments, matching the containers
 
 ### `Deprecated`
 

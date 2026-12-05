@@ -77,6 +77,17 @@ output:
           type: eval
           description: Reported version string for the tool.
 
+  versions_cuda:
+    - - "${task.process}":
+          type: string
+          description: Name of the Nextflow process that emitted the version.
+      - cuda:
+          type: string
+          description: Tool name associated with the emitted version value.
+      - 'python3 -c "import torch; print(torch.version.cuda or ''no CUDA available'')"':
+          type: eval
+          description: Reported version string for the tool.
+
 topics:
   versions:
     - - ${task.process}:
@@ -95,6 +106,15 @@ topics:
           type: string
           description: The tool name
       - 'python3 -c "import pydiffuse; print(pydiffuse.__version__)"':
+          type: eval
+          description: The expression to obtain the version of the tool
+    - - ${task.process}:
+          type: string
+          description: The process the versions were collected from
+      - cuda:
+          type: string
+          description: The tool name
+      - 'python3 -c "import torch; print(torch.version.cuda or ''no CUDA available'')"':
           type: eval
           description: The expression to obtain the version of the tool
 

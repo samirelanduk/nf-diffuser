@@ -3,46 +3,48 @@
         "content": [
             {
                 "CLIP_EMBED": {
-                    "pydiffuse": "0.4.1",
-                    "python": "3.13.15"
+                    "pydiffuse": "0.5.0",
+                    "python": "3.13.18"
                 },
                 "CLIP_ENCODE": {
-                    "pydiffuse": "0.4.1",
-                    "python": "3.13.15"
+                    "pydiffuse": "0.5.0",
+                    "python": "3.13.18"
                 },
                 "CLIP_TOKENIZE": {
-                    "pydiffuse": "0.4.1",
-                    "python": "3.13.15"
+                    "pydiffuse": "0.5.0",
+                    "python": "3.13.18"
                 },
                 "DENOISE": {
-                    "pydiffuse": "0.4.1",
-                    "python": "3.13.15"
+                    "cuda": "no CUDA available",
+                    "pydiffuse": "0.5.0",
+                    "python": "3.13.18"
                 },
                 "IMAGEQC_CLIPSCORE": {
-                    "python": "3.13.15",
+                    "python": "3.13.18",
                     "torch": "2.13.0+cpu",
                     "transformers": "5.15.0"
                 },
                 "IMAGEQC_GALLERY": {
                     "pillow": "12.3.0",
-                    "python": "3.13.15"
+                    "python": "3.13.18"
                 },
                 "IMAGEQC_STATS": {
                     "numpy": "2.5.2",
                     "pillow": "12.3.0",
-                    "python": "3.13.15"
+                    "python": "3.13.18"
                 },
                 "NOISE_CREATE": {
-                    "pydiffuse": "0.4.1",
-                    "python": "3.13.15"
+                    "pydiffuse": "0.5.0",
+                    "python": "3.13.18"
                 },
                 "NOISE_SCHEDULE": {
-                    "pydiffuse": "0.4.1",
-                    "python": "3.13.15"
+                    "pydiffuse": "0.5.0",
+                    "python": "3.13.18"
                 },
                 "VAE_DECODE": {
-                    "pydiffuse": "0.4.1",
-                    "python": "3.13.15"
+                    "cuda": "no CUDA available",
+                    "pydiffuse": "0.5.0",
+                    "python": "3.13.18"
                 },
                 "Workflow": {
                     "samirelanduk/nf-diffuser": "v1.1.0dev"
@@ -112,16 +114,16 @@
                 "vae/TREE_image.jpg"
             ],
             [
-                "SKY_embedding.pt:md5,ac08d24eadf72db76b9339160fda5ff9",
+                "SKY_embedding.pt:md5,5cbb0dfcd6262bcd86879d8b27caccc8",
                 "SKY_mappings.json:md5,01fe3ab09d0e7d892d25d29e17021f0a",
                 "SKY_tokens.json:md5,5099fb4c8456ae9e4fa1c53eaf608f19",
-                "TREE_embedding.pt:md5,deca1875f5335f8d8519e44c79783a9f",
+                "TREE_embedding.pt:md5,0a48a3c7b041cdb93f99ee7e9bd5fe3c",
                 "TREE_mappings.json:md5,227e5ce485ad139db9d77c8085cab132",
                 "TREE_tokens.json:md5,b2bccdce426229af036c64e29f9f9a1a",
-                "SKY_embedding.pt:md5,1026584102118434ff42cd47aa395a73",
+                "SKY_embedding.pt:md5,4d360b2702e88e0e895ebfe822cb37a8",
                 "SKY_mappings.json:md5,6398da3280ac4e05cc5a7b0910779ae2",
                 "SKY_tokens.json:md5,a3f64280b4b4acff50addc2a6ba8948d",
-                "TREE_embedding.pt:md5,d5bec03715bf7454b0dd92c45e7cf3d5",
+                "TREE_embedding.pt:md5,db4b41b6f1d031cd904a9aea71bb1b35",
                 "TREE_mappings.json:md5,66af12e047200d547995a2015bbe7f43",
                 "TREE_tokens.json:md5,a8df998ca0ce87c9ecbc6c4c65b10104",
                 "multiqc_citations.txt:md5,4c806e63a283ec1b7e78cdae3a923d4f",
@@ -129,7 +131,7 @@
                 "TREE_schedule.txt:md5,3f544e69d306c26bf19badc4473e32e6"
             ]
         ],
-        "timestamp": "2026-10-01T14:52:24.251542",
+        "timestamp": "2026-12-04T21:40:37.450169",
         "meta": {
             "nf-test": "0.9.4",
             "nextflow": "25.10.4"
