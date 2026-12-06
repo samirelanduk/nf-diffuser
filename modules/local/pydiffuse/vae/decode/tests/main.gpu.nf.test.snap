@@ -1,0 +1,50 @@
+{
+    "basic_versions_python": {
+        "content": [
+            [
+                [
+                    "VAE_DECODE",
+                    "python",
+                    "3.13.18"
+                ]
+            ]
+        ],
+        "timestamp": "2026-12-02T17:13:59.103289",
+        "meta": {
+            "nf-test": "0.9.4",
+            "nextflow": "25.10.4"
+        }
+    },
+    "basic_versions_cuda": {
+        "content": [
+            [
+                [
+                    "VAE_DECODE",
+                    "cuda",
+                    "13.0"
+                ]
+            ]
+        ],
+        "timestamp": "2026-12-02T17:13:59.105434",
+        "meta": {
+            "nf-test": "0.9.4",
+            "nextflow": "25.10.4"
+        }
+    },
+    "basic_versions_pydiffuse": {
+        "content": [
+            [
+                [
+                    "VAE_DECODE",
+                    "pydiffuse",
+                    "0.5.0"
+                ]
+            ]
+        ],
+        "timestamp": "2026-12-02T17:13:59.104515",
+        "meta": {
+            "nf-test": "0.9.4",
+            "nextflow": "25.10.4"
+        }
+    }
+}
