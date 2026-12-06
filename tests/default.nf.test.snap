@@ -47,7 +47,7 @@
                     "python": "3.13.18"
                 },
                 "Workflow": {
-                    "samirelanduk/nf-diffuser": "v1.1.0"
+                    "samirelanduk/nf-diffuser": "v1.2.0dev"
                 }
             },
             [
