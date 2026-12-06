@@ -48,6 +48,7 @@ jobs:
         uses: ./.github/actions/get-shards
         env:
           NFT_VER: ${{ env.NFT_VER }}
+          SKIP_GPU: "true"
         with:
           max_shards: 7
 
@@ -94,6 +95,7 @@ jobs:
         env:
           NFT_WORKDIR: ${{ env.NFT_WORKDIR }}
           NXF_VERSION: ${{ matrix.NXF_VER }}
+          SKIP_GPU: "true"
         with:
           profile: ${{ matrix.profile }}
           shard: ${{ matrix.shard }}
